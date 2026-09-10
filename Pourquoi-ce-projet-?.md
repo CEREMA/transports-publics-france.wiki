@@ -1,9 +1,31 @@
 # Contexte
-Le [Point d'Accès National aux données de transport](https://transport.data.gouv.fr/) est une plateforme mettant en relation les producteurs et les réutilisateurs de données, dont la mission d'améliorer la qualité de l'information fournies dans les service numériques d'aide au déplacement, notamment en lien avec les obligations définies dans la [réglementation européenne](https://doc.transport.data.gouv.fr/le-point-d-acces-national/cadre-juridique). 
 
-L'objectif est ce projet est de fournir, à partir des données publiées par transport.data.gouv, des données d'offre de transport plus facilement utilisables pour les cas d'usage d'analyse et d'étude de la mobilité. Le projet est ciblé sur les données de transport public (là où transport.data.gouv.fr couvre l'ensemble des services de mobilité).
+Les données d’offre de transport public sont collectées par le [Point d'Accès National transport.data.gouv.fr](https://transport.data.gouv.fr/). Elles sont d’abord utilisées par les fournisseurs de services numériques d’aide au déplacement : c’est la raison d’être du PAN.
 
-Le format GTFS est le standard mondial de description. Il existe une norme européenne Netex, obligatoire dans le cadre sur les services d'information. Netex décrit plus finement, ce qui est utile pour répondre aux besoins des services d'information aux usagers, mais pas forcément pour les besoins d'étude et d'analyse, en tout cas le format GTFS est le seul utilisé pour les études, avec un écosystème d'outils s'appuyant sur ce format (calculateur d'itinéraire et d'isochrones, logiciels de modélisation...).
+Elles peuvent être aussi utilisées pour répondre aux besoins d’analyse des mobilités et d’évaluation des politiques publiques par les services techniques des collectivités et services, les opérateurs, bureaux d’études et chercheurs, avec de multiples cas d’usage : Analyse de l'accessibilité territoriale, Planification et évaluation des politiques publiques de mobilité, Cartographie et visualisation de l'offre de transport, Urbanisme et aménagement du territoire, Analyse de l'emploi et de l'inclusion sociale, Modélisation environnementale et bilan carbone, Intégration dans des SIG et outils métier des collectivités, Recherche académique et modélisation des réseaux.
+Ce projet initié par le Cerema se positionne sur ce besoin : faciliter la réutilisation des données de transport public pour les études.
+
+Nous avons identifié 3  où nous proposons des données dérivées de transports
+
+- liste des réseaux et données d'offre France entière
+
+- arrêts
+
+- tronçons de ligne
+
+Le projet est en cours, avec des résultats attendus d'ici fin 2026. Dès que possible, nous communiquerons sur les 1ers résultats afin de , par exemple via le [site Données de mobilité du Cerema](https://www.expertises-territoires.fr/jcms/pl1_424299/fr/donnees-de-mobilite). Tous vos retours sont les bienvenus, merci d'avance pour vos retours, n'hésitez pas à créer des _issues_ !
+L'objectif sera. , des discussions ont eu lieu avec l'équipe, la DGITM, la DRIEAT qui , ainsi qu'avec l'IGN.
+
+
+## choix du format GTFS
+
+Le format GTFS est le standard mondial de description. Le PAN transport publie également les données au format de la norme européenne Netex, obligatoire dans le cadre sur les services d'information. Netex décrit plus finement, ce qui est utile pour répondre aux besoins des services d'information aux usagers, mais pas forcément pour les besoins d'étude et d'analyse. En pratique, le format GTFS est le seul utilisé pour les études, avec un écosystème d'outils s'appuyant sur ce format (calculateur d'itinéraire et d'isochrones, visualisation, logiciels de modélisation...).
+
+
+## rôle clé de l'open source
+
+Il nous semble essentiel de publier, en même temps que les données, le code source qui permet de les produire. En effet, il est probable que pour les besoins d'une analyse en particulier, les données publiées ne soient pas exactement celles souhaitées. Par exemple, l'analyse doit porter sur un jour de l'année particulier, sur un territoire particulier, ou les indicateurs associés aux données peuvent différer de ceux que nous proposons dans les données publier. 
+Aussi, pour faciliter la réutilisation, nous publierons le code source sous forme d'une bibliothèque python avec plusieurs modules (installable par pip ou uv).
 
 
 # données produites, et modules python
