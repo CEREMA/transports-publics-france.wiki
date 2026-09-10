@@ -8,13 +8,13 @@ La donnée GTFS reflète la complexité du transport public, dès qu'on rentre d
 
 Nous avons identifié 3 où nous proposons de publier des données dérivées de transports.data.gouv.fr :
 
-- liste des réseaux et données d'offre France entière
+- [liste des réseaux et données d'offre France entière](https://github.com/CEREMA/transports-publics-france/wiki/Liste-des-r%C3%A9seaux)
 
-- arrêts
+- [arrêts](https://github.com/CEREMA/transports-publics-france/wiki/Arr%C3%AAts)
 
-- tronçons de ligne
+- [tronçons de ligne](https://github.com/CEREMA/transports-publics-france/wiki/Tron%C3%A7ons)
 
-Le projet est en cours, avec des résultats attendus d'ici fin 2026. La version initiale est issue de discussions ont eu lieu avec [l'équipe du PAN transport](https://beta.gouv.fr/startups/transport.html), le bureau Stratégie et Prospective de la DGITM, l'équipe du [tableau de bord des mobilités durables de la DRIEAT](https://mobilites-durables.transports.gouv.fr/indicateurs/transports-collectifs/#reseau-tc), ainsi qu'avec [l'IGN](https://fabrique-de-la-donnee-territoriale.beta.gouv.fr/).
+Le projet est en cours, avec des résultats attendus d'ici fin 2026. La version initiale est issue de discussions ont eu lieu avec [l'équipe du PAN transport](https://beta.gouv.fr/startups/transport.html), le bureau Stratégie et Prospective de la DGITM, l'équipe du [tableau de bord des mobilités durables de la DRIEAT](https://mobilites-durables.transports.gouv.fr/indicateurs/transports-collectifs/#reseau-tc) (dont nous avons largement réutilisé le code R), ainsi qu'avec [l'IGN](https://fabrique-de-la-donnee-territoriale.beta.gouv.fr/).
 
 Dès que possible, nous communiquerons sur les 1ers résultats afin de prendre en compte les attentes (par exemple, fréquence de mise à jour des données, nouveaux indicateurs...), bugs identifiés et suggestions d'amélioration, par exemple via le [site Données de mobilité du Cerema](https://www.expertises-territoires.fr/jcms/pl1_424299/fr/donnees-de-mobilite). Tous vos retours sont les bienvenus, merci d'avance pour vos retours, n'hésitez pas à créer des _issues_ !
 L'objectif sera. , 
@@ -37,7 +37,7 @@ Pour faciliter la réutilisation, nous publierons le code source sous forme d'un
 L'idée est que les données produites ne répondront pas forcément au besoin d'un utilisateur donné,  : l'ouverture du code produisant les données permet à un utilisateur d'adapter le traitement pour produire exactement les données dont il a besoin.
 
 Pour faciliter l'utilisation et l'adaptation du code, le code est publié sous forme de package python, qui , et python étant le langage le plus répandu parmi les chargés d'étude, les modélisateurs et les géomaticiens.
-Le projet s'appuie sur des discussions avec l'équipe du PAN transport et l'équipe du tableau de bord des mobilités durables, qui produit notamment des indicateurs. Nous avons largement réutilisé le code du TDB .
+
 
 
 
