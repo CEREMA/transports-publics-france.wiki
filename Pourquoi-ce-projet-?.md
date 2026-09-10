@@ -1,9 +1,7 @@
 # Contexte
-Le point d'accès national aux données de transport, transport.data.gouv est une plateforme mettant en relation les producteurs et de données, et a pour mission d'améliorer la qualité de l'information fournies dans les service numériques d'aide au déplacement, notamment en lien avec les obligations définies dans la réglementation EU. 
+Le [Point d'Accès National aux données de transport](https://transport.data.gouv.fr/) est une plateforme mettant en relation les producteurs et les réutilisateurs de données, dont la mission d'améliorer la qualité de l'information fournies dans les service numériques d'aide au déplacement, notamment en lien avec les obligations définies dans la [réglementation européenne](https://doc.transport.data.gouv.fr/le-point-d-acces-national/cadre-juridique). 
 
-Ce projet se concentre sur la donnée de transport public.
-
-L'objectif est de fournir, à partir des données publiées par transport.data.gouv, des données d'offre de transport plus facilement utilisables pour les cas d'usage d'analyse et d'étude de la mobilité.
+L'objectif est ce projet est de fournir, à partir des données publiées par transport.data.gouv, des données d'offre de transport plus facilement utilisables pour les cas d'usage d'analyse et d'étude de la mobilité. Le projet est ciblé sur les données de transport public (là où transport.data.gouv.fr couvre l'ensemble des services de mobilité).
 
 Le format GTFS est le standard mondial de description. Il existe une norme européenne Netex, obligatoire dans le cadre sur les services d'information. Netex décrit plus finement, ce qui est utile pour répondre aux besoins des services d'information aux usagers, mais pas forcément pour les besoins d'étude et d'analyse, en tout cas le format GTFS est le seul utilisé pour les études, avec un écosystème d'outils s'appuyant sur ce format (calculateur d'itinéraire et d'isochrones, logiciels de modélisation...).
 
