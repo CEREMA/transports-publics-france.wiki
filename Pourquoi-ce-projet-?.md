@@ -3,7 +3,7 @@
 Les données d’offre de transport public sont collectées par le [Point d'Accès National transport.data.gouv.fr](https://transport.data.gouv.fr/). Elles sont d’abord utilisées par les fournisseurs de services numériques d’aide au déplacement : c’est la raison d’être du PAN.
 
 Elles peuvent être aussi utilisées pour répondre aux besoins d’analyse des mobilités et d’évaluation des politiques publiques par les services techniques des collectivités et services, les opérateurs, bureaux d’études et chercheurs, avec de multiples cas d’usage : Analyse de l'accessibilité territoriale, Planification et évaluation des politiques publiques de mobilité, Cartographie et visualisation de l'offre de transport, Urbanisme et aménagement du territoire, Analyse de l'emploi et de l'inclusion sociale, Modélisation environnementale et bilan carbone, Intégration dans des SIG et outils métier des collectivités, Recherche académique et modélisation des réseaux.
-Ce projet initié par le Cerema se positionne sur ce besoin : faciliter la réutilisation des données de transport public pour les études.
+Ce projet initié par le Cerema se positionne sur ce besoin : **faciliter la réutilisation des données de transport public pour les études**.
 
 Nous avons identifié 3  où nous proposons des données dérivées de transports
 
@@ -13,9 +13,10 @@ Nous avons identifié 3  où nous proposons des données dérivées de transport
 
 - tronçons de ligne
 
-Le projet est en cours, avec des résultats attendus d'ici fin 2026. Dès que possible, nous communiquerons sur les 1ers résultats afin de , par exemple via le [site Données de mobilité du Cerema](https://www.expertises-territoires.fr/jcms/pl1_424299/fr/donnees-de-mobilite). Tous vos retours sont les bienvenus, merci d'avance pour vos retours, n'hésitez pas à créer des _issues_ !
-L'objectif sera. , des discussions ont eu lieu avec l'équipe, la DGITM, la DRIEAT qui , ainsi qu'avec l'IGN.
+Le projet est en cours, avec des résultats attendus d'ici fin 2026. La version initiale est issue de discussions ont eu lieu avec [l'équipe du PAN transport](https://beta.gouv.fr/startups/transport.html), le bureau Stratégie et Prospective de la DGITM, l'équipe du [tableau de bord des mobilités durables de la DRIEAT](https://mobilites-durables.transports.gouv.fr/indicateurs/transports-collectifs/#reseau-tc), ainsi qu'avec [l'IGN](https://fabrique-de-la-donnee-territoriale.beta.gouv.fr/).
 
+Dès que possible, nous communiquerons sur les 1ers résultats afin de prendre en compte les attentes, bugs identifiés et suggestions d'amélioration, par exemple via le [site Données de mobilité du Cerema](https://www.expertises-territoires.fr/jcms/pl1_424299/fr/donnees-de-mobilite). Tous vos retours sont les bienvenus, merci d'avance pour vos retours, n'hésitez pas à créer des _issues_ !
+L'objectif sera. , 
 
 ## choix du format GTFS
 
